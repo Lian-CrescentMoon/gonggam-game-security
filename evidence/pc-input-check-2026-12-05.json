@@ -1,0 +1,18 @@
+{
+  "project": "IITP-2026-00084",
+  "acknowledgement": "본 연구는 과학기술정보통신부 및 정보통신기획평가원의 AI중심대학사업 지원을 받아 수행되었음(IITP-2026-00084)",
+  "environment": "연구팀 Windows PC, 합성 선정용 파일과 정해진 응답을 돌려주는 모의 함수",
+  "tested_at": "2026-12-05T15:58:50.270974+09:00",
+  "valid_cases": 7,
+  "values_per_case": 8,
+  "bytes_matched_per_case": 32,
+  "invalid_cases": 2,
+  "detector_calls_on_invalid_input": 0,
+  "regression": {
+    "tests_passed": 95,
+    "subtests_passed": 67,
+    "failed": 0,
+    "skipped": 0
+  },
+  "scope": "파일에서 읽은 숫자의 값·순서와 모의 함수의 입력을 대조했다. 실환경 모델 학습과 성능 평가는 별도 확인 대상이다."
+}
