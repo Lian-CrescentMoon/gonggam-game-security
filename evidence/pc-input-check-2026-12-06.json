@@ -2,25 +2,23 @@
   "project": "IITP-2026-00084",
   "acknowledgement": "본 연구는 과학기술정보통신부 및 정보통신기획평가원의 AI중심대학사업 지원을 받아 수행되었음(IITP-2026-00084)",
   "environment": "연구팀 Windows PC, 임시 SQLite 보관 원문과 합성 선정용 파일 및 정해진 응답을 돌려주는 모의 함수",
-  "tested_at": "2026-12-06T07:25:44+09:00",
-  "compared_candidates": 20,
+  "tested_at": "2026-12-06T07:39:14+09:00",
+  "compared_candidates": 21,
   "total_candidates": 38,
-  "values_per_case": 20,
-  "bytes_matched_per_case": 80,
+  "values_per_case": 21,
+  "bytes_matched_per_case": 84,
   "boundary_checks": {
-    "fitted_vel_0_returns_0_0": true,
-    "fitted_vel_15_per_hr_matches_0_501037": true,
-    "fitted_vel_70_and_175_per_hr_clipped_at_1_0": true,
-    "spec_max9_boundaries_and_degenerate_eps_1e_9_verified": true,
-    "invalid_inputs_and_under_30_rejected": true
+    "registered_5_phases_and_raw_600_upper_clip_verified": true,
+    "fallback_play_default_1_0_verified": true,
+    "strict_unregistered_and_invalid_inputs_rejected": true
   },
   "guard_checks": {
-    "cache_separated_from_9_to_19col": true,
-    "both_selection_and_calibration_matched_80bytes": true,
-    "mutual_exclusion_19_and_20_rejected": true,
+    "cache_separated_from_9_to_20col": true,
+    "both_selection_and_calibration_matched_84bytes": true,
+    "mutual_exclusion_20_and_21_rejected": true,
     "detector_calls_after_cache_hit": 1,
     "detector_calls_on_tampered_reference": 0,
-    "mismatched_20th_0_5_rejected": true
+    "mismatched_21st_0_5_rejected": true
   },
   "regression": {
     "tests_passed": 14,
@@ -28,5 +26,5 @@
     "failed": 0,
     "skipped": 0
   },
-  "scope": "정상 학습 구간 요청 건수·점수 변화량·초당 점수 변화 속도 p99 기준의 저장·복원과 스무 번째 입력(점수 이상 속도율)을 포함한 스무 개 값(80바이트)의 선정·보정 양쪽 학습 파일·모의 함수 일치를 대조했다. 실환경 모델 학습과 성능 평가는 별도 확인 대상이다."
+  "scope": "정상 학습 구간 요청 건수·점수 변화량·점수 속도 p99 기준과 단계별 봇 빈도 여유비 계산을 포함한 스물한 개 값(84바이트)의 선정·보정 양쪽 학습 파일·모의 함수 일치를 대조했다. 실환경 모델 학습과 성능 평가는 별도 확인 대상이다."
 }
