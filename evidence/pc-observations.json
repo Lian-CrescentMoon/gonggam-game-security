@@ -1,0 +1,61 @@
+{
+  "grant": "IITP-2026-00084",
+  "acknowledgement": "본 연구는 과학기술정보통신부 및 정보통신기획평가원의 AI중심대학사업 지원을 받아 수행되었음(IITP-2026-00084)",
+  "game_restart": {
+    "observed_at": "2026-12-04T08:51:39+09:00",
+    "environment": "Windows PC, 모의 게임과 호출기를 별도 프로세스로 실행, 로컬 소켓 통신",
+    "exit_code_meaning": "0은 명령 성공, 0 이외의 값은 명령 실패",
+    "runs": [
+      {
+        "game": "A",
+        "first_reply": {
+          "event": "score_submit",
+          "sequence": 1,
+          "status": "ok"
+        },
+        "caller_exit_after_stop": 1,
+        "game_exit_on_reused_run_id": 1,
+        "caller_exit_on_old_run_id": 1,
+        "reply_after_restart": {
+          "event": "score_submit",
+          "sequence": 1,
+          "status": "ok"
+        }
+      },
+      {
+        "game": "B",
+        "first_reply": {
+          "event": "action",
+          "sequence": 1,
+          "status": "ok"
+        },
+        "caller_exit_after_stop": 1,
+        "game_exit_on_reused_run_id": 1,
+        "caller_exit_on_old_run_id": 1,
+        "reply_after_restart": {
+          "event": "action",
+          "sequence": 1,
+          "status": "ok"
+        }
+      }
+    ]
+  },
+  "partial_receipt": {
+    "observed_at": "2026-12-04T06:44:30+09:00",
+    "environment": "Windows PC, 합성 로그, 로컬 SQLite 송수신 저장소, 부분 응답과 최종 조회는 시험 대역",
+    "initial_confirmed": [
+      1,
+      3
+    ],
+    "initial_unconfirmed": [
+      2
+    ],
+    "contiguous_after_initial_reply": 1,
+    "resent_sequences": [
+      2
+    ],
+    "contiguous_after_retry": 3,
+    "additional_releases_on_final_check": 0,
+    "receiver_records": 3
+  }
+}
