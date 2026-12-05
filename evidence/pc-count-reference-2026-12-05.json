@@ -1,0 +1,12 @@
+{
+  "project": "IITP-2026-00084",
+  "acknowledgement": "본 연구는 과학기술정보통신부 및 정보통신기획평가원의 AI중심대학사업 지원을 받아 수행되었음(IITP-2026-00084)",
+  "scope": "연구팀 PC 합성 자료에서 학습 기준 계산을 검증했다. 실제 모델 학습과 성능 평가는 별도이다.",
+  "started_at": "2026-12-05T16:30:54.019301+09:00",
+  "normal_windows_per_case": 30,
+  "excluded_label_case_normal_windows": 29,
+  "rejected_below_minimum": true,
+  "heldout_label_change_unchanged": true,
+  "test_module_passed": 6,
+  "failures": 0
+}
