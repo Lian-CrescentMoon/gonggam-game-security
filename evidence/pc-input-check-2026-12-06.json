@@ -2,23 +2,24 @@
   "project": "IITP-2026-00084",
   "acknowledgement": "본 연구는 과학기술정보통신부 및 정보통신기획평가원의 AI중심대학사업 지원을 받아 수행되었음(IITP-2026-00084)",
   "environment": "연구팀 Windows PC, 임시 SQLite 보관 원문과 합성 선정용 파일 및 정해진 응답을 돌려주는 모의 함수",
-  "tested_at": "2026-12-06T06:16:39+09:00",
-  "compared_candidates": 12,
+  "tested_at": "2026-12-06T06:23:16+09:00",
+  "compared_candidates": 13,
   "total_candidates": 38,
-  "values_per_case": 12,
-  "bytes_matched_per_case": 48,
+  "values_per_case": 13,
+  "bytes_matched_per_case": 52,
   "boundary_checks": {
-    "zero_and_two_violations_return_0_0": true,
-    "three_and_seven_violations_return_1_0": true,
-    "invalid_counts_negative_bool_float_str_rejected": true,
+    "low_sample_n2_returns_0_0": true,
+    "unit_positive_rate3_cv0_and_rate600_cv009_return_1_0": true,
+    "exact_cv_0_10_returns_0_0": true,
+    "zero_mean_interval_and_invalid_args_rejected": true,
     "nonbinary_csv_0_5_rejected": true
   },
   "guard_checks": {
-    "cache_separated_from_9_10_11col": true,
-    "positive_calibration_case_matched_48bytes": true,
+    "cache_separated_from_9_10_11_12col": true,
+    "calibration_csv_52bytes_matched": true,
     "detector_calls_after_cache_hit": 1,
     "detector_calls_on_tampered_reference": 0,
-    "flipped_binary_12th_1_0_rejected": true
+    "flipped_binary_13th_1_0_rejected": true
   },
   "regression": {
     "tests_passed": 14,
@@ -26,5 +27,5 @@
     "failed": 0,
     "skipped": 0
   },
-  "scope": "정상 학습 구간 요청 건수 기준의 저장·복원과 열두 번째 입력(순번 위반 규칙 판정)을 포함한 열두 개 값(48바이트)의 음성(선정 2건→0.0)·양성(보정 3건→1.0) 학습 파일·모의 함수 일치를 대조했다. 실환경 모델 학습과 성능 평가는 별도 확인 대상이다."
+  "scope": "정상 학습 구간 요청 건수 기준의 저장·복원과 열세 번째 입력(봇 간격·빈도 규칙 판정)을 포함한 열세 개 값(52바이트)의 선정 창 학습 파일·모의 함수 일치(보정 창 52바이트·단위 양성·경계 확인 포함)를 대조했다. 실환경 모델 학습과 성능 평가는 별도 확인 대상이다."
 }
