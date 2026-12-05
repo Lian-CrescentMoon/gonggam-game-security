@@ -2,25 +2,22 @@
   "project": "IITP-2026-00084",
   "acknowledgement": "본 연구는 과학기술정보통신부 및 정보통신기획평가원의 AI중심대학사업 지원을 받아 수행되었음(IITP-2026-00084)",
   "environment": "연구팀 Windows PC, 임시 SQLite 보관 원문과 합성 선정용 파일 및 정해진 응답을 돌려주는 모의 함수",
-  "tested_at": "2026-12-06T05:48:45+09:00",
-  "compared_candidates": 9,
+  "tested_at": "2026-12-06T05:57:11+09:00",
+  "compared_candidates": 10,
   "total_candidates": 38,
-  "values_per_case": 9,
-  "bytes_matched_per_case": 36,
-  "reference_replay": {
-    "normal_train_windows": 30,
-    "median_count": 2.0,
-    "median_absolute_deviation": 1.0,
-    "selection_request_count": 7,
-    "replayed_in_isolated_process": true,
-    "inputs_removed_before_replay": true,
-    "tampered_reference_rejected": true,
-    "below_minimum_29_rejected": true
+  "values_per_case": 10,
+  "bytes_matched_per_case": 40,
+  "boundary_checks": {
+    "low_sample_n2_cv_1_0": true,
+    "rate_capped_600_cv0_1000": true,
+    "zero_mean_interval_rejected": true,
+    "invalid_member_or_rate_rejected": true
   },
   "guard_checks": {
+    "cache_separated_from_9col": true,
     "detector_calls_after_cache_hit": 1,
     "detector_calls_on_tampered_reference": 0,
-    "mismatched_9th_in_range_rejected": true
+    "mismatched_10th_in_range_rejected": true
   },
   "regression": {
     "tests_passed": 14,
@@ -28,5 +25,5 @@
     "failed": 0,
     "skipped": 0
   },
-  "scope": "정상 학습 구간 요청 건수 기준의 저장·복원과 아홉 개 값(36바이트)의 학습 파일·모의 함수 일치를 대조했다. 실환경 모델 학습과 성능 평가는 별도 확인 대상이다."
+  "scope": "정상 학습 구간 요청 건수 기준의 저장·복원과 열 번째 입력(요청 빈도·간격 변동계수 비율)을 포함한 열 개 값(40바이트)의 학습 파일·모의 함수 일치를 대조했다. 실환경 모델 학습과 성능 평가는 별도 확인 대상이다."
 }
