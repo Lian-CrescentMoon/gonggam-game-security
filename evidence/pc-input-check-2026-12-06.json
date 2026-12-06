@@ -1,16 +1,11 @@
 {
-  "project": "IITP-2026-00084",
-  "acknowledgement": "본 연구는 과학기술정보통신부 및 정보통신기획평가원의 AI중심대학사업 지원을 받아 수행되었음(IITP-2026-00084)",
+  "grant": "IITP-2026-00084",
   "checked_at": "2026-12-06T13:19:43+09:00",
-  "scope": "research-team Windows PC synthetic comparison (local-synthetic-v1); formal model specification, real model training, official performance evaluation, and datacenter VM isolation remain separate",
-  "compared_candidates": 38,
-  "total_candidates": 38,
-  "remaining_candidates": 0,
-  "latest_candidate": {
-    "index": 38,
+  "feature_count": 38,
+  "buffer_size_bytes": 152,
+  "pca_feature": {
     "id": "f36",
     "name": "f_pca_reconstruction_error",
-    "matched_bytes": 152,
     "train_baseline_windows": 30,
     "n_components": 14,
     "max_reconstruction_error": 9.999999974752427e-07,
@@ -28,11 +23,10 @@
     "mismatched_csv_rejected": true,
     "mutual_exclusion_37_38_rejected": true
   },
-  "regression": {
-    "pytest_passed": 14,
-    "junitxml_total_tests": 22,
+  "pytest": {
+    "passed": 14,
+    "junitxml_total": 22,
     "failures": 0,
-    "errors": 0,
-    "skipped": 0
+    "errors": 0
   }
 }
