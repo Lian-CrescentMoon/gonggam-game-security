@@ -1,29 +1,31 @@
 {
   "project": "IITP-2026-00084",
   "acknowledgement": "본 연구는 과학기술정보통신부 및 정보통신기획평가원의 AI중심대학사업 지원을 받아 수행되었음(IITP-2026-00084)",
-  "checked_at": "2026-12-06T11:49:49+09:00",
+  "checked_at": "2026-12-06T12:48:48+09:00",
   "scope": "research-team Windows PC synthetic comparison (local-synthetic-v1); formal model specification, real model training, official performance evaluation, and datacenter VM isolation remain separate",
-  "compared_candidates": 36,
+  "compared_candidates": 37,
   "total_candidates": 38,
-  "remaining_candidates": 2,
+  "remaining_candidates": 1,
   "latest_candidate": {
-    "index": 36,
-    "id": "f34",
-    "name": "device_relation_concentration",
-    "matched_bytes": 144,
+    "index": 37,
+    "id": "f35",
+    "name": "f_iforest_anomaly_score",
+    "matched_bytes": 148,
     "train_baseline_windows": 30,
-    "degenerate_quantile_handled": true,
-    "selection_digest": "ecbb333a420715c5e5e3cae26c8582c124c1f55b506724124e1ad8086b34c404",
-    "calibration_digest": "a2348fb63aed39eceb361530d5379109d347020d3e10e39644a6cf3eb261146b"
+    "n_trees": 4,
+    "selection_value": 0.0,
+    "calibration_value": 1.0,
+    "selection_digest": "29a0120b20a35c3c29f80ef58f05c4b6b6bf1e806036204ad8c420053e002923",
+    "calibration_digest": "e0d0c8550cc0416ba8f7a9224169cf824ed00e8f7aafba60fd52c4a12ee510da"
   },
   "verification_checks": {
-    "selection_bytes_matched": 144,
-    "calibration_bytes_matched": 144,
+    "selection_bytes_matched": 148,
+    "calibration_bytes_matched": 148,
     "cache_separated_from_earlier_versions": true,
     "cache_hit_extra_detector_calls": 0,
     "tampered_reference_detector_calls": 0,
     "mismatched_csv_rejected": true,
-    "mutual_exclusion_35_36_rejected": true
+    "mutual_exclusion_36_37_rejected": true
   },
   "regression": {
     "pytest_passed": 14,
